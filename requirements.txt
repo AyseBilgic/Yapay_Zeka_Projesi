@@ -1,0 +1,7 @@
+# dcgan_portrait_generation/requirements.txt
+torch
+torchvision
+numpy
+matplotlib
+Pillow
+tqdm
